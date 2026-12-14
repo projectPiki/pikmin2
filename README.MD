@@ -11,7 +11,7 @@ Pikmin 2
 [discord]: https://discord.gg/CWKqYMePX8
 [progress]: https://decomp.dev/projectPiki/pikmin2
 
-A work-in-progress decompilation of Pikmin 2.
+A complete matching decompilation of Pikmin 2 (GameCube, 2004).
 
 Supported versions:
 
